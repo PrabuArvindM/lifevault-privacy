@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeVault — Offline-First Encrypted Personal Vault</title>
+  <meta name="description" content="Manage warranties, vehicles, identity records, documents, and recurring renewals in one offline-first encrypted vault." />
+  <style>
+    :root {
+      --bg: #0b0f0c;
+      --surface: #121914;
+      --border: #233126;
+      --text: #eef3ee;
+      --muted: #9eb0a2;
+      --accent: #a3e635;
+      --accent-dim: rgba(163, 230, 53, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #18291d 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-dim);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.2rem;
+      line-height: 1.15;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0 0 24px;
+      max-width: 660px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0b0f0c;
+    }
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      color: #d0ddd1;
+      font-size: 0.94rem;
+    }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="pill">Offline-First &bull; AES-256 Encrypted</div>
+      <h1>LifeVault — Your Life, Organized</h1>
+      <p class="subtitle">
+        Track electronics warranties, vehicle insurance, PUC &amp; fuel/service logs, identity renewals,
+        scanned multi-page PDF documents, and recurring subscriptions — completely private on your device,
+        with optional 6-digit PIN-encrypted backup to your personal Google Drive AppData folder.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy-policy/">Read Privacy Policy</a>
+        <a class="btn btn-secondary" href="./privacy-policy/#data-deletion">Data Deletion Guide</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Electronics &amp; Warranties</h2>
+        <p>Store invoices, warranty deadlines, purchase spend, and instant renewal reminders.</p>
+      </div>
+      <div class="card">
+        <h2>Vehicles &amp; Highway Mode</h2>
+        <p>Keep RC, insurance PDF, PUC, driving licence, fuel logs, and service history one tap away.</p>
+      </div>
+      <div class="card">
+        <h2>Encrypted Vault &amp; Sync</h2>
+        <p>AES-encrypted SQLite + AES-256-GCM files, Face ID / Fingerprint lock, and PIN-encrypted Drive sync.</p>
+      </div>
+      <div class="card">
+        <h2>On-Device OCR &amp; Scanner</h2>
+        <p>Scan multi-page PDFs and extract dates/text privately offline using MLKit / Apple Vision.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Developer: Arvind M &bull; Support: <a href="mailto:prabuarvind2005@gmail.com">prabuarvind2005@gmail.com</a> &bull;
+        <a href="./privacy-policy/">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
