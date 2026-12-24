@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LifeVault — Privacy Policy &amp; Data Safety</title>
-  <meta name="description" content="Privacy Policy, Google Drive AppData usage disclosure, and data deletion instructions for LifeVault." />
+  <title>SafePetti — Privacy Policy &amp; Data Safety</title>
+  <meta name="description" content="Privacy Policy, Google Drive AppData usage disclosure, and data deletion instructions for SafePetti." />
   <style>
     :root {
       --bg: #0b0f0c;
@@ -99,19 +99,19 @@
 <body>
   <div class="container">
     <header>
-      <div class="badge">LifeVault Privacy &amp; Security Policy</div>
+      <div class="badge">SafePetti Privacy &amp; Security Policy</div>
       <h1>Privacy Policy</h1>
       <div class="meta">
-        Application: <strong>LifeVault</strong> (<code>com.arvindm.lifevault</code>) &bull;
+        Application: <strong>SafePetti</strong> (<code>com.arvindm.safepetti</code>) &bull;
         Developer: <strong>Arvind Solutions</strong> (PRABU ARVIND M) &bull;
-        Last Updated: <strong>24 December 2026</strong>
+        Last Updated: <strong>25 December 2026</strong>
       </div>
     </header>
 
     <section>
       <h2>1. Overview &amp; Local-First Architecture</h2>
       <p>
-        LifeVault is an offline-first personal organizer for managing product warranties, vehicle compliance &amp; expenses,
+        SafePetti is an offline-first personal organizer for managing product warranties, vehicle compliance &amp; expenses,
         personal identity records, encrypted documents, and recurring subscriptions.
       </p>
       <p>
@@ -125,7 +125,7 @@
       <ul>
         <li><strong>Encrypted Local Database:</strong> Structured records (products, vehicles, reminders, subscriptions, service logs) are stored locally in an AES-encrypted SQLite database (<code>sqlite3mc</code>).</li>
         <li><strong>Encrypted Attachments:</strong> Uploaded PDFs, receipts, scanned documents, and photos are encrypted at rest using <code>AES-256-GCM</code> with hardware-backed keys via Android Keystore / iOS Keychain.</li>
-        <li><strong>Biometric &amp; PIN App Lock:</strong> Optional App Lock verifies your identity locally through Android BiometricPrompt / Face ID / Touch ID and salted PIN hashes. Biometric data is never accessed by LifeVault or sent off your device.</li>
+        <li><strong>Biometric &amp; PIN App Lock:</strong> Optional App Lock verifies your identity locally through Android BiometricPrompt / Face ID / Touch ID and salted PIN hashes. Biometric data is never accessed by SafePetti or sent off your device.</li>
       </ul>
     </section>
 
@@ -142,13 +142,13 @@
     <section>
       <h2>4. Google Sign-In &amp; App-Private Google Drive Backup</h2>
       <p>
-        If you voluntarily connect your Google Account in LifeVault, the app requests profile info (name, email, avatar)
+        If you voluntarily connect your Google Account in SafePetti, the app requests profile info (name, email, avatar)
         for account display and the restricted-to-app <code>https://www.googleapis.com/auth/drive.appdata</code> scope for optional backup and cross-device sync.
       </p>
       <ul>
         <li><strong>Client-Side Encrypted Backups &amp; Seamless Cross-Device Sync:</strong> Before leaving your device, your backup archive is encrypted locally (<code>AES-256-GCM</code>) and stored inside your personal Google Drive <code>appDataFolder</code> so your devices (Android, iOS, macOS, Windows) can automatically sync without requiring a password by default. You can also set an optional <strong>6-digit Privacy PIN</strong> in Settings for an extra zero-knowledge lock (or remove/reset it anytime).</li>
-        <li><strong>Hidden App Folder Only:</strong> LifeVault accesses only its own hidden <code>appDataFolder</code> in your Google Drive. It cannot browse, read, modify, or delete any of your other Google Drive files.</li>
-        <li><strong>Google API Services User Data Policy (Limited Use):</strong> LifeVault's use and transfer of information received from Google APIs strictly adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. LifeVault never sells Google user data, uses it for advertising, or uses it to train third-party AI/ML models.</li>
+        <li><strong>Hidden App Folder Only:</strong> SafePetti accesses only its own hidden <code>appDataFolder</code> in your Google Drive. It cannot browse, read, modify, or delete any of your other Google Drive files.</li>
+        <li><strong>Google API Services User Data Policy (Limited Use):</strong> SafePetti's use and transfer of information received from Google APIs strictly adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. SafePetti never sells Google user data, uses it for advertising, or uses it to train third-party AI/ML models.</li>
       </ul>
     </section>
 
@@ -156,7 +156,7 @@
       <h2>5. Identity Vault Disclaimer</h2>
       <p>
         The Identity Vault section is strictly a user-managed personal digital organizer for storing copies and expiry dates
-        (such as passport or driver's license reminders). LifeVault is an independent personal application and is not affiliated with,
+        (such as passport or driver's license reminders). SafePetti is an independent personal application and is not affiliated with,
         endorsed by, or connected to any government agency.
       </p>
     </section>
@@ -166,15 +166,15 @@
       <p>You retain full ownership and control over your data at all times:</p>
       <ul>
         <li><strong>Export:</strong> Export spend summaries and reports (CSV/PDF) or encrypted offline backup archives directly from the app.</li>
-        <li><strong>Delete Local &amp; Cloud Data:</strong> Open <strong>Settings &rarr; Danger Zone &rarr; Delete All Data</strong> inside LifeVault to permanently erase all local encrypted database records, attachments, secure keys, and (when connected) your remote Google Drive <code>appDataFolder</code> backup archive.</li>
-        <li><strong>Revoke Google Access:</strong> You may disconnect Google Backup inside LifeVault Settings or revoke LifeVault's access anytime from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Security Permissions</a> page.</li>
+        <li><strong>Delete Local &amp; Cloud Data:</strong> Open <strong>Settings &rarr; Danger Zone &rarr; Delete All Data</strong> inside SafePetti to permanently erase all local encrypted database records, attachments, secure keys, and (when connected) your remote Google Drive <code>appDataFolder</code> backup archive.</li>
+        <li><strong>Revoke Google Access:</strong> You may disconnect Google Backup inside SafePetti Settings or revoke SafePetti's access anytime from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Security Permissions</a> page.</li>
       </ul>
     </section>
 
     <section>
       <h2>7. Children's Privacy</h2>
       <p>
-        LifeVault is not directed to children under the age of 13 and does not knowingly collect personal information from children.
+        SafePetti is not directed to children under the age of 13 and does not knowingly collect personal information from children.
       </p>
     </section>
 
@@ -188,8 +188,8 @@
     </section>
 
     <footer>
-      <p><a href="../">&larr; Back to LifeVault Home</a></p>
-      <p>&copy; 2026 LifeVault &bull; Arvind Solutions</p>
+      <p><a href="../">&larr; Back to SafePetti Home</a></p>
+      <p>&copy; 2026 SafePetti &bull; Arvind Solutions</p>
     </footer>
   </div>
 </body>
