@@ -146,7 +146,7 @@
         for account display and the restricted-to-app <code>https://www.googleapis.com/auth/drive.appdata</code> scope for optional backup and cross-device sync.
       </p>
       <ul>
-        <li><strong>End-to-End Encrypted Backups:</strong> Before leaving your device, your backup archive is encrypted locally using your 6-digit Backup PIN.</li>
+        <li><strong>Client-Side Encrypted Backups &amp; Seamless Cross-Device Sync:</strong> Before leaving your device, your backup archive is encrypted locally (<code>AES-256-GCM</code>) and stored inside your personal Google Drive <code>appDataFolder</code> so your devices (Android, iOS, macOS, Windows) can automatically sync without requiring a password by default. You can also set an optional <strong>6-digit Privacy PIN</strong> in Settings for an extra zero-knowledge lock (or remove/reset it anytime).</li>
         <li><strong>Hidden App Folder Only:</strong> LifeVault accesses only its own hidden <code>appDataFolder</code> in your Google Drive. It cannot browse, read, modify, or delete any of your other Google Drive files.</li>
         <li><strong>Google API Services User Data Policy (Limited Use):</strong> LifeVault's use and transfer of information received from Google APIs strictly adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. LifeVault never sells Google user data, uses it for advertising, or uses it to train third-party AI/ML models.</li>
       </ul>
